@@ -85,11 +85,11 @@ I am dedicated to advancing industry standards and fostering growth.
 
 <!-- textlint-disable terminology -->
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#60074](https://github.com/kubernetes/website/issues/60074) in [kubernetes/website](https://github.com/kubernetes/website)
-2. ❗ Opened issue [#60073](https://github.com/kubernetes/website/issues/60073) in [kubernetes/website](https://github.com/kubernetes/website)
-3. ❗ Opened issue [#60072](https://github.com/kubernetes/website/issues/60072) in [kubernetes/website](https://github.com/kubernetes/website)
-4. ❗ Opened issue [#60071](https://github.com/kubernetes/website/issues/60071) in [kubernetes/website](https://github.com/kubernetes/website)
-5. ❗ Opened issue [#60070](https://github.com/kubernetes/website/issues/60070) in [kubernetes/website](https://github.com/kubernetes/website)
+1. ❌ Closed PR [#8](https://github.com/electrocucaracha/yt-conferences/pull/8) in [electrocucaracha/yt-conferences](https://github.com/electrocucaracha/yt-conferences)
+2. ❗ Opened issue [#60074](https://github.com/kubernetes/website/issues/60074) in [kubernetes/website](https://github.com/kubernetes/website)
+3. ❗ Opened issue [#60073](https://github.com/kubernetes/website/issues/60073) in [kubernetes/website](https://github.com/kubernetes/website)
+4. ❗ Opened issue [#60072](https://github.com/kubernetes/website/issues/60072) in [kubernetes/website](https://github.com/kubernetes/website)
+5. ❗ Opened issue [#60071](https://github.com/kubernetes/website/issues/60071) in [kubernetes/website](https://github.com/kubernetes/website)
 <!--END_SECTION:activity-->
 <!-- textlint-enable terminology -->
 
