@@ -85,11 +85,11 @@ I am dedicated to advancing industry standards and fostering growth.
 
 <!-- textlint-disable terminology -->
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#8](https://github.com/electrocucaracha/yt-conferences/pull/8) in [electrocucaracha/yt-conferences](https://github.com/electrocucaracha/yt-conferences)
-2. ❗ Opened issue [#60074](https://github.com/kubernetes/website/issues/60074) in [kubernetes/website](https://github.com/kubernetes/website)
-3. ❗ Opened issue [#60073](https://github.com/kubernetes/website/issues/60073) in [kubernetes/website](https://github.com/kubernetes/website)
-4. ❗ Opened issue [#60072](https://github.com/kubernetes/website/issues/60072) in [kubernetes/website](https://github.com/kubernetes/website)
-5. ❗ Opened issue [#60071](https://github.com/kubernetes/website/issues/60071) in [kubernetes/website](https://github.com/kubernetes/website)
+1. 🔒 Closed issue [#31](https://github.com/electrocucaracha/gh-workflows/issues/31) in [electrocucaracha/gh-workflows](https://github.com/electrocucaracha/gh-workflows)
+2. 🔒 Closed issue [#27](https://github.com/electrocucaracha/gh-workflows/issues/27) in [electrocucaracha/gh-workflows](https://github.com/electrocucaracha/gh-workflows)
+3. 🔒 Closed issue [#163](https://github.com/electrocucaracha/kubevirt-actions-runner/issues/163) in [electrocucaracha/kubevirt-actions-runner](https://github.com/electrocucaracha/kubevirt-actions-runner)
+4. 🔒 Closed issue [#165](https://github.com/electrocucaracha/kubevirt-actions-runner/issues/165) in [electrocucaracha/kubevirt-actions-runner](https://github.com/electrocucaracha/kubevirt-actions-runner)
+5. ❌ Closed PR [#8](https://github.com/electrocucaracha/yt-conferences/pull/8) in [electrocucaracha/yt-conferences](https://github.com/electrocucaracha/yt-conferences)
 <!--END_SECTION:activity-->
 <!-- textlint-enable terminology -->
 
