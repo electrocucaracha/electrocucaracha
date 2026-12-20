@@ -85,11 +85,11 @@ I am dedicated to advancing industry standards and fostering growth.
 
 <!-- textlint-disable terminology -->
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#39](https://github.com/electrocucaracha/ai-changelog/issues/39) in [electrocucaracha/ai-changelog](https://github.com/electrocucaracha/ai-changelog)
-2. ❌ Closed PR [#40](https://github.com/electrocucaracha/ai-changelog/pull/40) in [electrocucaracha/ai-changelog](https://github.com/electrocucaracha/ai-changelog)
-3. 🔒 Closed issue [#33](https://github.com/electrocucaracha/gh-workflows/issues/33) in [electrocucaracha/gh-workflows](https://github.com/electrocucaracha/gh-workflows)
-4. 🔒 Closed issue [#59](https://github.com/electrocucaracha/ai-prepare-commit-msg/issues/59) in [electrocucaracha/ai-prepare-commit-msg](https://github.com/electrocucaracha/ai-prepare-commit-msg)
-5. 🔒 Closed issue [#32](https://github.com/electrocucaracha/gh-workflows/issues/32) in [electrocucaracha/gh-workflows](https://github.com/electrocucaracha/gh-workflows)
+1. 🗣 Commented on [#60105](https://github.com/kubernetes/website/pull/60105#issuecomment-7857860845) in [kubernetes/website](https://github.com/kubernetes/website)
+2. 🗣 Commented on [#60106](https://github.com/kubernetes/website/pull/60106#issuecomment-7857852990) in [kubernetes/website](https://github.com/kubernetes/website)
+3. 🗣 Commented on [#60107](https://github.com/kubernetes/website/pull/60107#issuecomment-7857850276) in [kubernetes/website](https://github.com/kubernetes/website)
+4. 🗣 Commented on [#60108](https://github.com/kubernetes/website/pull/60108#issuecomment-7857846194) in [kubernetes/website](https://github.com/kubernetes/website)
+5. 🗣 Commented on [#60110](https://github.com/kubernetes/website/pull/60110#issuecomment-7857795889) in [kubernetes/website](https://github.com/kubernetes/website)
 <!--END_SECTION:activity-->
 <!-- textlint-enable terminology -->
 
