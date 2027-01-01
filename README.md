@@ -85,11 +85,11 @@ I am dedicated to advancing industry standards and fostering growth.
 
 <!-- textlint-disable terminology -->
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#60105](https://github.com/kubernetes/website/pull/60105#issuecomment-7857860845) in [kubernetes/website](https://github.com/kubernetes/website)
-2. 🗣 Commented on [#60106](https://github.com/kubernetes/website/pull/60106#issuecomment-7857852990) in [kubernetes/website](https://github.com/kubernetes/website)
-3. 🗣 Commented on [#60107](https://github.com/kubernetes/website/pull/60107#issuecomment-7857850276) in [kubernetes/website](https://github.com/kubernetes/website)
-4. 🗣 Commented on [#60108](https://github.com/kubernetes/website/pull/60108#issuecomment-7857846194) in [kubernetes/website](https://github.com/kubernetes/website)
-5. 🗣 Commented on [#60110](https://github.com/kubernetes/website/pull/60110#issuecomment-7857795889) in [kubernetes/website](https://github.com/kubernetes/website)
+1. 🗣 Commented on [#63429](https://github.com/kubernetes/website/pull/63429#issuecomment-8268568541) in [kubernetes/website](https://github.com/kubernetes/website)
+2. 🗣 Commented on [#63429](https://github.com/kubernetes/website/pull/63429#issuecomment-8268517584) in [kubernetes/website](https://github.com/kubernetes/website)
+3. 🗣 Commented on [#63500](https://github.com/kubernetes/website/pull/63500#issuecomment-8268145969) in [kubernetes/website](https://github.com/kubernetes/website)
+4. 🗣 Commented on [#60105](https://github.com/kubernetes/website/pull/60105#issuecomment-7857860845) in [kubernetes/website](https://github.com/kubernetes/website)
+5. 🗣 Commented on [#60106](https://github.com/kubernetes/website/pull/60106#issuecomment-7857852990) in [kubernetes/website](https://github.com/kubernetes/website)
 <!--END_SECTION:activity-->
 <!-- textlint-enable terminology -->
 
