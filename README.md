@@ -85,11 +85,11 @@ I am dedicated to advancing industry standards and fostering growth.
 
 <!-- textlint-disable terminology -->
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#63429](https://github.com/kubernetes/website/pull/63429#issuecomment-8268568541) in [kubernetes/website](https://github.com/kubernetes/website)
-2. 🗣 Commented on [#63429](https://github.com/kubernetes/website/pull/63429#issuecomment-8268517584) in [kubernetes/website](https://github.com/kubernetes/website)
-3. 🗣 Commented on [#63500](https://github.com/kubernetes/website/pull/63500#issuecomment-8268145969) in [kubernetes/website](https://github.com/kubernetes/website)
-4. 🗣 Commented on [#60105](https://github.com/kubernetes/website/pull/60105#issuecomment-7857860845) in [kubernetes/website](https://github.com/kubernetes/website)
-5. 🗣 Commented on [#60106](https://github.com/kubernetes/website/pull/60106#issuecomment-7857852990) in [kubernetes/website](https://github.com/kubernetes/website)
+1. 🔒 Closed issue [#132](https://github.com/electrocucaracha/bootstrap-vagrant/issues/132) in [electrocucaracha/bootstrap-vagrant](https://github.com/electrocucaracha/bootstrap-vagrant)
+2. ❌ Closed PR [#270](https://github.com/electrocucaracha/pkg-mgr_scripts/pull/270) in [electrocucaracha/pkg-mgr_scripts](https://github.com/electrocucaracha/pkg-mgr_scripts)
+3. 🔒 Closed issue [#344](https://github.com/electrocucaracha/openstack-multinode/issues/344) in [electrocucaracha/openstack-multinode](https://github.com/electrocucaracha/openstack-multinode)
+4. ❌ Closed PR [#345](https://github.com/electrocucaracha/openstack-multinode/pull/345) in [electrocucaracha/openstack-multinode](https://github.com/electrocucaracha/openstack-multinode)
+5. ❌ Closed PR [#343](https://github.com/electrocucaracha/openstack-multinode/pull/343) in [electrocucaracha/openstack-multinode](https://github.com/electrocucaracha/openstack-multinode)
 <!--END_SECTION:activity-->
 <!-- textlint-enable terminology -->
 
